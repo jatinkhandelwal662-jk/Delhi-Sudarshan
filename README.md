@@ -44,11 +44,7 @@ It acts as an **intelligent middleware** that tunnels into existing government l
 **CITIZEN CALL DEMO:** [Click Here For Citizen Call Demo](https://delhi-sudarshan-backend.onrender.com/citizen.html) | **Open this on a mobile device** to receive the call from the AI.
 
 ---
-
-<video width="640" height="360" controls>
-  <source src="delhi-sudarshan.mp4" type="video/mp4">
-</video>
-
+https://github.com/jatinkhandelwal662-jk/Delhi-Sudarshan-frontend/raw/main/delhi-sudarshan.mp4
 ---
 
 ## ✨ Key Features (The USP)
