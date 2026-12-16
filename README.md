@@ -50,7 +50,7 @@ It acts as an **intelligent middleware** that tunnels into existing government l
   <em>Watch how citizens register complaints in real time via <b>Vaani</b> and how officers monitor resolution on the command center:</em>
   <br><br>
 
-https://github.com/user-attachments/assets/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+https://github.com/jatinkhandelwal662-jk/Delhi-Sudarshan-frontend/raw/main/delhi-sudarshan.mp4
 
 </div>
 
